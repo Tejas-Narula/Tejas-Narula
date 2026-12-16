@@ -1,6 +1,8 @@
 <div align="center">
   <a href="#">
-    <img src="./bannerGif.webp" alt="Tejas — Interactive 3D Portfolio" width="100%" />
+    <img width="800" height="304" alt="4secBannerGif2" src="https://github.com/user-attachments/assets/6dc7b8d0-aae7-4a3b-ba74-165f62914597" />
+
+
   </a>
   <br />
   <sub>&#8593; Click the banner above to visit my website</sub>
