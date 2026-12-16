@@ -1,6 +1,7 @@
 <div align="center">
   <a href="#">
-    <img width="800" height="304" alt="4secBannerGif2" src="https://github.com/user-attachments/assets/6dc7b8d0-aae7-4a3b-ba74-165f62914597" />
+    <img width="780" height="323" alt="4secBannerGif3" src="https://github.com/user-attachments/assets/255a5654-24b1-4434-a45b-1988b1b52548" />
+
 
 
   </a>
