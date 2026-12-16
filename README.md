@@ -1,6 +1,6 @@
 <div align="center">
-  <a href="https://tejas-narula.vercel.app/">
-    <img src="./bannerGif.gif" alt="Tejas — Interactive 3D Portfolio" width="100%" />
+  <a href="#">
+    <img src="./bannerGif.webp" alt="Tejas — Interactive 3D Portfolio" width="100%" />
   </a>
   <br />
   <sub>&#8593; Click the banner above to visit my website</sub>
