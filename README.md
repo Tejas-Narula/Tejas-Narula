@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="#">
+  <a href="https://tejasnarula.dev/">
     <img width="780" height="323" alt="4secBannerGif3" src="https://github.com/user-attachments/assets/255a5654-24b1-4434-a45b-1988b1b52548" />
 
 
@@ -13,7 +13,7 @@
   <h3>Computer Science Engineer &middot; Manipal University Jaipur</h3>
 
   <p>
-    <a href="https://tejas-narula.vercel.app/">
+    <a href="https://tejasnarula.dev/">
       <img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=vercel&logoColor=4ADE80" alt="Portfolio" />
     </a>
     <a href="https://linkedin.com/in/tejas-narula-5b9a7b35b">
